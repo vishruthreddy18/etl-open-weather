@@ -1,0 +1,1 @@
+{"_invocation_id": "ffebeac1-5aca-4763-87ea-9f17b135d9fc", "linked": {"0": {"name": "model.weather_data_project.my_first_dbt_models", "type": "model"}, "1": {"name": "model.weather_data_project.my_second_dbt_models", "type": "model"}}}
